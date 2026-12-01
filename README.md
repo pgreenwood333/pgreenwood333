@@ -48,7 +48,7 @@ Solfeggio Frequencies brings the nine classical solfeggio tones, from 174 Hz to 
 <sub>Version 1.2.5, updated 2026-10-22 · What's new: New Lifetime option: pay once, no subscription · Smoother paywall and purchase flow · Bug fixes and performance improvements</sub>
 </td></tr></table>
 
-<sub>App list refreshes automatically from the App Store · last checked November 2026</sub>
+<sub>App list refreshes automatically from the App Store · last checked December 2026</sub>
 
 <!-- APPS:END -->
 
