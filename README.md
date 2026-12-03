@@ -25,11 +25,11 @@ Free up gigabytes on your iPhone in seconds. · Free Up Storage finds the photos
 </td></tr></table>
 
 <table><tr>
-<td width="96" valign="top"><a href="https://apps.apple.com/us/app/study-timer-studyscape/id6792306693"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/bb/1b/f6bb1ba4-0369-c083-8e26-dee9824b1b25/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="80" alt="Study Timer: Studyscape icon"></a></td>
+<td width="96" valign="top"><a href="https://apps.apple.com/us/app/study-timer-studyscape/id6792306693"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/4f/b5/774fb57e-aa66-d441-d632-0da0b56d5d89/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="80" alt="Study Timer: Studyscape icon"></a></td>
 <td valign="top">
 <b><a href="https://apps.apple.com/us/app/study-timer-studyscape/id6792306693">Study Timer: Studyscape</a></b> · Productivity · ★ 5.0 (2 ratings)<br>
 Studyscape is a study timer that puts you somewhere calm. Pick a scene, set how long you want to work, and press Start. The scene loops on your screen with its own sound until the timer ends. · Fireplace cabin, Beach waves, Jungle…<br>
-<sub>Version 2.0.1, updated 2026-12-01 · What's new: Two fixes on the Focus screen: starting a session now goes straight from the countdown to your scene, and the top row stays where it is when you close a sheet…</sub>
+<sub>Version 2.1.0, updated 2026-12-03 · What's new: Changing scenes no longer turns your phone back upright. Pick a new scene with your phone sideways and it stays sideways. · The last step before the plans now…</sub>
 </td></tr></table>
 
 <table><tr>
